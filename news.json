@@ -1,32 +1,48 @@
 {
   "feedName": "Fix-It Helper News",
-  "updated": "2026-11-20",
+  "updated": "2026-12-02",
   "items": [
     {
       "id": "2026-11-kb5132061-install-fails",
-      "date": "2026-11-12",
-      "type": "problem",
-      "title": "November Windows 11 update fails with error 0x800f0993, 0x800f0989 or 0x80070306",
-      "summary": "The November 2026 security update (KB5132061) gets stuck near the end or keeps failing on some PCs. Microsoft says it affects PCs that installed the optional October preview update (KB5127936).",
-      "whatToDo": "Microsoft is repairing affected PCs automatically through Windows Update. Leave the computer on and connected to the internet, then check for updates again. Do not reset or reinstall Windows over this.",
+      "date": "2026-11-16",
+      "type": "fixed",
+      "title": "November Windows 11 update install errors (0x800f0993, 0x800f0989, 0x80070306) are fixed",
+      "summary": "Some PCs that had the optional October preview update (KB5127936) could not install the November 2026 security update (KB5132061). Microsoft says it has now repaired affected PCs automatically through Windows Update.",
+      "whatToDo": "Keep the computer on and connected to the internet, then open Windows Update and choose Check for updates. If the update still fails after a day, restart the computer and try again. There is no need to reset or reinstall Windows.",
       "match": { "windows": "11", "versions": ["24H2", "25H2", "26H2"], "missingUpdate": "KB5132061" },
       "action": "run:winupdate",
       "actionLabel": "Open Windows Update",
-      "source": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-kb5132061-installation-issues-0x80070306-0x800f0989-0x800f0993-errors/",
-      "sourceName": "BleepingComputer"
+      "source": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/11/kb5132061-windows-11-24h2-25h2-26h2-security-update",
+      "sourceName": "Microsoft",
+      "expires": "2027-02-14"
     },
     {
       "id": "2026-11-26h2-usb-audio",
       "date": "2026-11-10",
       "type": "fixed",
-      "title": "Windows 11 26H2: USB headsets and speakers with no sound",
-      "summary": "After installing Windows 11 version 26H2, some USB audio devices did not start. Device Manager showed Code 10, and there was no sound. Microsoft fixed this in the November 2026 update (KB5132061).",
+      "title": "Windows 11: USB headsets and speakers with no sound are fixed",
+      "summary": "After the September 2026 update or the move to version 26H2, some USB headsets, speakers and microphones stopped working, showed Code 10 in Device Manager, or had no sound. Microsoft fixed this in the November 2026 update (KB5132061).",
       "whatToDo": "Install the latest update from Windows Update, then restart the computer.",
-      "match": { "windows": "11", "versions": ["26H2"], "missingUpdate": "KB5132061" },
+      "match": { "windows": "11", "versions": ["24H2", "25H2", "26H2"], "missingUpdate": "KB5132061" },
       "action": "run:winupdate",
       "actionLabel": "Open Windows Update",
       "source": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
-      "sourceName": "Microsoft"
+      "sourceName": "Microsoft",
+      "expires": "2027-02-08"
+    },
+    {
+      "id": "2026-11-win10-usb-audio",
+      "date": "2026-11-10",
+      "type": "fixed",
+      "title": "Windows 10: USB headsets and speakers with no sound are fixed",
+      "summary": "After the September 2026 update, some USB headsets, speakers and microphones on Windows 10 stopped working, showed Code 10 in Device Manager, or had no sound. Microsoft fixed this in the November 2026 update (KB5131096).",
+      "whatToDo": "Install the latest update from Windows Update, then restart the computer. This PC needs to be enrolled in Extended Security Updates to receive it.",
+      "match": { "windows": "10", "missingUpdate": "KB5131096" },
+      "action": "run:winupdate",
+      "actionLabel": "Open Windows Update",
+      "source": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-22h2",
+      "sourceName": "Microsoft",
+      "expires": "2027-02-08"
     },
     {
       "id": "2026-10-24h2-end-of-updates",
@@ -83,15 +99,16 @@
     {
       "id": "2026-11-nvidia-62114-video",
       "date": "2026-11-04",
-      "type": "problem",
-      "title": "NVIDIA RTX 50 series: video freezes or goes black after driver 621.01",
+      "type": "fixed",
+      "title": "NVIDIA RTX 50 series: video freezes or black screens after driver 621.01 are fixed",
       "summary": "NVIDIA driver 621.14 (November 4, 2026) fixes video playback that could freeze or show a black screen on some GeForce RTX 50 series cards after driver 621.01.",
       "whatToDo": "Update the NVIDIA driver to 621.14 or newer, using the NVIDIA App or the NVIDIA website.",
       "match": { "gpu": "RTX 50", "nvidiaDriverBelow": "621.14" },
       "action": "url:https://www.nvidia.com/en-us/drivers/",
       "actionLabel": "Get the NVIDIA driver",
       "source": "https://www.techspot.com/drivers/driver/file/information/18444/",
-      "sourceName": "TechSpot"
+      "sourceName": "TechSpot",
+      "expires": "2027-02-01"
     },
     {
       "id": "2026-09-nvidia-legacy-security",
