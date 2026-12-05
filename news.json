@@ -1,7 +1,33 @@
 {
   "feedName": "Fix-It Helper News",
-  "updated": "2026-11-20",
+  "updated": "2026-12-05",
   "items": [
+    {
+      "id": "2026-12-pxhlpa64-boot-loop",
+      "date": "2026-12-02",
+      "type": "problem",
+      "title": "Windows 11 may not start after recent updates on PCs with old CD burning or Photoshop Elements software",
+      "summary": "Microsoft confirmed that recent Windows 11 updates can stop some PCs from starting, or make them restart over and over. It happens on PCs with an old driver from Adobe Photoshop Elements 9 or older Roxio, Corel or Sonic CD and DVD burning programs. Microsoft says a fix is coming in the next few days.",
+      "whatToDo": "If you have Photoshop Elements 9 or an old Roxio, Corel or Sonic disc burning program, update it to its newest version from the maker's website, or remove it if you no longer use it (Settings, Apps, Installed apps), then restart. After that, install updates as normal. If your PC already will not start, ask a trusted technician or Microsoft Support for help.",
+      "match": { "windows": "11", "versions": ["24H2", "25H2", "26H1", "26H2"] },
+      "source": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
+      "sourceName": "Microsoft",
+      "expires": "2027-02-28"
+    },
+    {
+      "id": "2026-11-nvidia-62140-ssd-writes",
+      "date": "2026-11-24",
+      "type": "fixed",
+      "title": "NVIDIA driver bug that kept writing to your drive is fixed in driver 621.40",
+      "summary": "Some recent NVIDIA drivers, including 621.14 and 621.24, kept writing a log file to the system drive in the background, which can wear out an SSD faster. NVIDIA driver 621.40 (November 24, 2026) includes a fix.",
+      "whatToDo": "Update the NVIDIA driver to 621.40 or newer, using the NVIDIA App or the NVIDIA website. Laptop owners can also check the laptop maker's support page for a recommended driver.",
+      "match": { "gpu": "RTX|GTX 16", "nvidiaDriverBelow": "621.40" },
+      "action": "url:https://www.nvidia.com/en-us/drivers/",
+      "actionLabel": "Get the NVIDIA driver",
+      "source": "https://www.techrepublic.com/article/news-nvidia-621-40-ssd-write-bug-fix-affected-gpus/",
+      "sourceName": "TechRepublic",
+      "expires": "2027-02-22"
+    },
     {
       "id": "2026-11-kb5132061-install-fails",
       "date": "2026-11-12",
@@ -69,16 +95,17 @@
     },
     {
       "id": "2026-11-amd-ssd-writes",
-      "date": "2026-11-18",
+      "date": "2026-12-02",
       "type": "fixed",
-      "title": "AMD Radeon driver bug that kept writing to your drive is fixed",
-      "summary": "AMD Software 26.11.1 (November 12) fixed heavy background writes to the system drive on Radeon RX 7000 and newer, including writes while moving or resizing windows. Version 26.11.2 (November 18) fixed the same problem for RX 5000 and RX 6000 on Windows 10, plus Smart Access Memory turning off after installing on Windows 10.",
-      "whatToDo": "Update AMD Software: Adrenalin Edition to version 26.11.2 or newer.",
+      "title": "AMD Radeon driver bug that kept writing to your drive is fixed, now for older cards too",
+      "summary": "AMD Software 26.11.1 and 26.11.2 fixed heavy background writes to the system drive on Radeon RX 5000 and newer cards. Version 26.12.1 (December 2) now fixes the same problem for older Radeon RX 400, RX 500, RX Vega and Radeon VII cards.",
+      "whatToDo": "Radeon RX 5000 or newer: update AMD Software: Adrenalin Edition to 26.11.2 or newer. Radeon RX 400, RX 500, RX Vega or Radeon VII: install version 26.12.1 from the AMD website.",
       "match": { "gpu": "AMD|Radeon" },
       "action": "url:https://www.amd.com/en/support/download/drivers.html",
       "actionLabel": "Get the AMD driver",
-      "source": "https://www.amd.com/en/resources/support-articles/release-notes/RN-RAD-WIN-26-11-2.html",
-      "sourceName": "AMD"
+      "source": "https://www.amd.com/en/resources/support-articles/faqs/PA-365.html",
+      "sourceName": "AMD",
+      "expires": "2027-02-28"
     },
     {
       "id": "2026-11-nvidia-62114-video",
