@@ -62,7 +62,7 @@ An item with no `match` is shown to everyone as general news.
 
 For safety, the app only accepts these. Anything else is ignored, and the news list can never run commands on anyone's PC.
 
-- `fix:internet`, `fix:cleanup`, `fix:graphics`, `fix:update`, `fix:windows`, `fix:apps`, `fix:virus`, `fix:explain`, `fix:sound`, `fix:printer`, `fix:taskbar`, `fix:clock`, `fix:bluetooth`. These open one of the app's own fixes.
+- `fix:internet`, `fix:cleanup`, `fix:graphics`, `fix:update`, `fix:windows`, `fix:apps`, `fix:virus`, `fix:explain`, `fix:sound`, `fix:printer`, `fix:taskbar`, `fix:clock`, `fix:bluetooth`, `fix:bios`. These open one of the app's own fixes.
 - `run:winupdate`, `run:devmgmt`, `run:security`, `run:taskmgr`, `run:startup`, `run:power`, `run:explorer`, `run:mdsched`. These open a Windows settings page or tool.
 - `url:https://...` opens a web page. Only `https` links are allowed.
 
