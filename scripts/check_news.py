@@ -11,7 +11,7 @@ from datetime import date
 ALLOWED_RUN = {"run:winupdate", "run:devmgmt", "run:security", "run:taskmgr",
                "run:startup", "run:power", "run:explorer", "run:mdsched"}
 ALLOWED_FIX = {"internet", "cleanup", "graphics", "update", "windows", "apps", "virus",
-               "explain", "sound", "printer", "taskbar", "clock", "bluetooth", "report", "bios"}
+               "explain", "sound", "printer", "taskbar", "clock", "bluetooth", "report", "bios", "leftovers", "uninstall"}
 MATCH_KEYS = {"windows", "versions", "editions", "gpu", "nvidiaDriverBelow", "hasUpdate", "missingUpdate"}
 TYPES = {"problem", "fixed", "info"}
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
