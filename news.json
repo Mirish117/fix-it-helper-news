@@ -1,7 +1,47 @@
 {
   "feedName": "Fix-It Helper News",
-  "updated": "2026-11-20",
+  "updated": "2026-12-12",
   "items": [
+    {
+      "id": "2026-12-kb5135566-install-fails",
+      "date": "2026-12-11",
+      "type": "problem",
+      "title": "December Windows 11 update keeps failing with error 0x800f081f",
+      "summary": "On some PCs the December 2026 update downloads but then fails to install, sometimes at 99 percent, with error 0x800f081f. Microsoft says it mostly affects PCs that installed the optional October preview update, and it is looking for a fix.",
+      "whatToDo": "You can keep using your PC as normal. Leave it on and connected to the internet, and try Check for updates again in a few days. Do not reset or reinstall Windows over this. We will update this note when Microsoft releases a fix.",
+      "match": { "windows": "11", "versions": ["25H2", "26H2"], "missingUpdate": "KB5143899" },
+      "action": "run:winupdate",
+      "actionLabel": "Open Windows Update",
+      "source": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
+      "sourceName": "Microsoft",
+      "expires": "2027-02-28"
+    },
+    {
+      "id": "2026-12-bluetooth-calls-fixed",
+      "date": "2026-12-11",
+      "type": "fixed",
+      "title": "Windows 11: phone calls over Bluetooth and in Phone Link stopped working, now fixed",
+      "summary": "After the December 8, 2026 update, some PCs could still connect to a phone over Bluetooth but could not make or answer calls, for example in the Phone Link app. Bluetooth speakers and headphones were not affected. Microsoft fixed this in an extra update (KB5143899) on December 11.",
+      "whatToDo": "Open Windows Update, choose Check for updates, install everything offered, then restart the computer.",
+      "match": { "windows": "11", "versions": ["25H2", "26H2"], "hasUpdate": "KB5135566", "missingUpdate": "KB5143899" },
+      "action": "run:winupdate",
+      "actionLabel": "Open Windows Update",
+      "source": "https://support.microsoft.com/help/5143899",
+      "sourceName": "Microsoft",
+      "expires": "2027-02-28"
+    },
+    {
+      "id": "2026-12-taskmgr-cpu-speed",
+      "date": "2026-12-11",
+      "type": "info",
+      "title": "Windows 11: Task Manager may show the wrong processor speed",
+      "summary": "Since the late November 2026 updates, Task Manager on some PCs shows a fixed, lower processor speed instead of the real one. Microsoft says this is only a display mistake: your computer is not actually slower.",
+      "whatToDo": "Nothing to do. You can ignore the speed number in Task Manager. Microsoft will fix it in a future Windows update.",
+      "match": { "windows": "11", "versions": ["25H2", "26H2"] },
+      "source": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
+      "sourceName": "Microsoft",
+      "expires": "2027-02-15"
+    },
     {
       "id": "2026-11-kb5132061-install-fails",
       "date": "2026-11-12",
