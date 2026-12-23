@@ -1,6 +1,6 @@
 {
   "feedName": "Fix-It Helper News",
-  "updated": "2026-12-19",
+  "updated": "2026-12-23",
   "items": [
     {
       "id": "2026-12-kb5135566-install-fails",
@@ -122,12 +122,26 @@
       "sourceName": "Help Net Security"
     },
     {
+      "id": "2026-12-amd-26121-memory-leak",
+      "date": "2026-12-16",
+      "type": "fixed",
+      "title": "AMD Radeon RX 5000 and newer: driver 26.12.1 fixes memory filling up as you open and close programs",
+      "summary": "On Radeon RX 5000 series and newer cards, older AMD drivers could slowly use up system memory each time a program was opened and closed, which can make the PC sluggish over time. AMD fixed this in AMD Software: Adrenalin Edition 26.12.1, released in mid-December 2026.",
+      "whatToDo": "Update AMD Software: Adrenalin Edition to version 26.12.1 or newer from AMD's website, then restart the computer. On a laptop, AMD suggests checking the laptop maker's website for its graphics driver first.",
+      "match": { "gpu": "RX (5[0-9]{3}|6[0-9]{3}|7[0-9]{3}|9[0-9]{3})" },
+      "action": "url:https://www.amd.com/en/support/download/drivers.html",
+      "actionLabel": "Get the AMD driver",
+      "source": "https://www.amd.com/en/resources/support-articles/release-notes/RN-RAD-WIN-26-12-1.html",
+      "sourceName": "AMD",
+      "expires": "2027-03-16"
+    },
+    {
       "id": "2026-11-amd-ssd-writes",
       "date": "2026-12-16",
       "type": "fixed",
       "title": "AMD Radeon driver bug that kept writing to your drive is fixed, now for older cards too",
       "summary": "Some AMD Radeon drivers kept writing lots of data to the main drive in the background, even when moving or resizing windows. AMD fixed this in version 26.11.2 for Radeon RX 5000 and newer, and in a separate 26.12.1 driver for older RX 400, RX 500, Vega and Radeon VII cards. Version 26.11.2 also fixed Smart Access Memory turning off on Windows 10.",
-      "whatToDo": "Update AMD Software: Adrenalin Edition from AMD's website. For Radeon RX 5000 and newer, use version 26.11.2 or newer. For Radeon RX 400, RX 500, Vega or Radeon VII, install the 26.12.1 driver made for those cards.",
+      "whatToDo": "Update AMD Software: Adrenalin Edition from AMD's website. For Radeon RX 5000 and newer, use version 26.12.1 or newer, which also includes this fix. For Radeon RX 400, RX 500, Vega or Radeon VII, install the 26.12.1 driver made for those cards.",
       "match": { "gpu": "AMD|Radeon" },
       "action": "url:https://www.amd.com/en/support/download/drivers.html",
       "actionLabel": "Get the AMD driver",
