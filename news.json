@@ -1,7 +1,128 @@
 {
   "feedName": "Fix-It Helper News",
-  "updated": "2026-11-20",
+  "updated": "2026-12-26",
   "items": [
+    {
+      "id": "2026-12-kb5135566-0x800f081f",
+      "date": "2026-12-11",
+      "type": "problem",
+      "title": "December Windows 11 update fails with error 0x800f081f",
+      "summary": "On some PCs the December 2026 security update (KB5135566) downloads but then fails to install, sometimes at 99 percent, with error 0x800f081f. Microsoft says it mostly affects PCs that installed the optional October preview update.",
+      "whatToDo": "Leave the computer on and connected to the internet. Windows Update should repair it by itself, so check for updates again later. If it still fails, open Settings, then System, then Recovery, and under Fix problems using Windows Update choose Reinstall now. This keeps your files, apps and settings.",
+      "match": {
+        "windows": "11",
+        "versions": [
+          "24H2",
+          "25H2",
+          "26H2"
+        ],
+        "missingUpdate": "KB5135566"
+      },
+      "action": "run:winupdate",
+      "actionLabel": "Open Windows Update",
+      "source": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
+      "sourceName": "Microsoft",
+      "expires": "2027-03-01"
+    },
+    {
+      "id": "2026-12-bluetooth-handsfree-calls",
+      "date": "2026-12-11",
+      "type": "fixed",
+      "title": "Windows 11: calls through Bluetooth headsets and Phone Link stopped working",
+      "summary": "After the December 2026 update, some PCs could still pair with a phone or headset but could not make or take calls over Bluetooth, and the Phone Link Calls tab showed a connection error. Music and other sound were not affected. Microsoft fixed this in an extra update released December 11 (KB5143899).",
+      "whatToDo": "Open Windows Update and choose Check for updates. If KB5143899 is listed under Advanced options, then Optional updates, install it. Restart the computer afterwards.",
+      "match": {
+        "windows": "11",
+        "versions": [
+          "24H2",
+          "25H2",
+          "26H2"
+        ],
+        "hasUpdate": "KB5135566",
+        "missingUpdate": "KB5143899"
+      },
+      "action": "run:winupdate",
+      "actionLabel": "Open Windows Update",
+      "source": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
+      "sourceName": "Microsoft",
+      "expires": "2027-02-15"
+    },
+    {
+      "id": "2026-12-old-disc-software-boot-loop",
+      "date": "2026-12-08",
+      "type": "fixed",
+      "title": "Windows 11 would not start on some PCs with old Roxio, Corel or Photoshop Elements software",
+      "summary": "Since late October 2026, some PCs with older Roxio, Corel or Sonic disc-burning programs, or Adobe Photoshop Elements 9 or older, kept restarting or stopped at the Windows logo after updating. The December 2026 update (KB5135566) stops this from happening to more PCs.",
+      "whatToDo": "Install the latest update from Windows Update. If you no longer use those old programs, it is a good idea to uninstall them first. If a PC already will not start, wait for the blue recovery screen, then choose Troubleshoot, Advanced options, Quick machine recovery, and let it connect to the internet.",
+      "match": {
+        "windows": "11",
+        "versions": [
+          "24H2",
+          "25H2",
+          "26H2"
+        ],
+        "missingUpdate": "KB5135566"
+      },
+      "action": "run:winupdate",
+      "actionLabel": "Open Windows Update",
+      "source": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
+      "sourceName": "Microsoft",
+      "expires": "2027-02-28"
+    },
+    {
+      "id": "2026-12-taskmgr-cpu-speed",
+      "date": "2026-12-11",
+      "type": "info",
+      "title": "Task Manager may show the wrong processor speed after recent Windows 11 updates",
+      "summary": "After the November and December 2026 updates, Task Manager can show a fixed, low processor speed. Microsoft says this is only a display mistake: the computer is not actually running slower.",
+      "whatToDo": "Nothing to do. You do not need to change any settings. Microsoft plans to fix the display in a future update.",
+      "match": {
+        "windows": "11",
+        "versions": [
+          "24H2",
+          "25H2",
+          "26H2"
+        ]
+      },
+      "action": "run:taskmgr",
+      "actionLabel": "Open Task Manager",
+      "source": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
+      "sourceName": "Microsoft",
+      "expires": "2027-02-15"
+    },
+    {
+      "id": "2026-12-amd-26121-fixes",
+      "date": "2026-12-16",
+      "type": "fixed",
+      "title": "AMD Software 26.12.1 fixes a memory leak and several game crashes on Radeon cards",
+      "summary": "AMD Software 26.12.1 (December 16, 2026) fixes memory slowly being used up when you open and close apps many times on Radeon RX 5000 and newer. It also fixes crashes or timeouts in games such as Delta Force, Cyberpunk 2077 and Crimson Desert, and while streaming with OBS.",
+      "whatToDo": "Update AMD Software: Adrenalin Edition to version 26.12.1 or newer. Laptop users should check the laptop maker's website first.",
+      "match": {
+        "gpu": "Radeon.*RX ?[5-9][0-9]{3}"
+      },
+      "action": "url:https://www.amd.com/en/support/download/drivers.html",
+      "actionLabel": "Get the AMD driver",
+      "source": "https://www.amd.com/en/resources/support-articles/release-notes/rn-rad-win-26-12-1.html",
+      "sourceName": "AMD",
+      "expires": "2027-03-01"
+    },
+    {
+      "id": "2026-11-nvidia-ssd-writes",
+      "date": "2026-11-24",
+      "type": "fixed",
+      "title": "NVIDIA drivers 621.14 and 621.24 kept writing to your drive, fixed in 621.40",
+      "summary": "NVIDIA drivers 621.14 and 621.24 could write large amounts of log data to the system drive in the background, even when the PC was idle, which can wear out an SSD faster. NVIDIA fixed this in driver 621.40.",
+      "whatToDo": "Update the NVIDIA driver to 621.40 or newer (621.47 is the latest), using the NVIDIA App or the NVIDIA website. Laptop users can also check the laptop maker's website.",
+      "match": {
+        "gpu": "RTX|GTX 16",
+        "nvidiaDriverBelow": "621.40"
+      },
+      "action": "url:https://www.nvidia.com/en-us/drivers/",
+      "actionLabel": "Get the NVIDIA driver",
+      "source": "https://hothardware.com/news/nvidia-geforce-driver-62140-targets-ssd-bug-survived-hotfix",
+      "sourceName": "HotHardware",
+      "expires": "2027-02-15"
+    },
     {
       "id": "2026-11-kb5132061-install-fails",
       "date": "2026-11-12",
@@ -9,7 +130,15 @@
       "title": "November Windows 11 update fails with error 0x800f0993, 0x800f0989 or 0x80070306",
       "summary": "The November 2026 security update (KB5132061) gets stuck near the end or keeps failing on some PCs. Microsoft says it affects PCs that installed the optional October preview update (KB5127936).",
       "whatToDo": "Microsoft is repairing affected PCs automatically through Windows Update. Leave the computer on and connected to the internet, then check for updates again. Do not reset or reinstall Windows over this.",
-      "match": { "windows": "11", "versions": ["24H2", "25H2", "26H2"], "missingUpdate": "KB5132061" },
+      "match": {
+        "windows": "11",
+        "versions": [
+          "24H2",
+          "25H2",
+          "26H2"
+        ],
+        "missingUpdate": "KB5132061"
+      },
       "action": "run:winupdate",
       "actionLabel": "Open Windows Update",
       "source": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-kb5132061-installation-issues-0x80070306-0x800f0989-0x800f0993-errors/",
@@ -22,7 +151,13 @@
       "title": "Windows 11 26H2: USB headsets and speakers with no sound",
       "summary": "After installing Windows 11 version 26H2, some USB audio devices did not start. Device Manager showed Code 10, and there was no sound. Microsoft fixed this in the November 2026 update (KB5132061).",
       "whatToDo": "Install the latest update from Windows Update, then restart the computer.",
-      "match": { "windows": "11", "versions": ["26H2"], "missingUpdate": "KB5132061" },
+      "match": {
+        "windows": "11",
+        "versions": [
+          "26H2"
+        ],
+        "missingUpdate": "KB5132061"
+      },
       "action": "run:winupdate",
       "actionLabel": "Open Windows Update",
       "source": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
@@ -35,7 +170,13 @@
       "title": "Windows 11 version 24H2 Home and Pro no longer get security updates",
       "summary": "Support for Windows 11 version 24H2 Home and Pro ended on October 13, 2026. The October 2026 update was the last one for these editions.",
       "whatToDo": "Update to Windows 11 version 26H2. Open Windows Update, choose Check for updates, then Download and install.",
-      "match": { "windows": "11", "versions": ["24H2"], "editions": "^(Core|Professional)" },
+      "match": {
+        "windows": "11",
+        "versions": [
+          "24H2"
+        ],
+        "editions": "^(Core|Professional)"
+      },
       "action": "run:winupdate",
       "actionLabel": "Open Windows Update",
       "source": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-11-24h2-home-and-pro-reached-end-of-support/amp/",
@@ -48,7 +189,13 @@
       "title": "Windows 11 version 26H2 is now rolling out automatically",
       "summary": "Windows 11 version 26H2 is available for all eligible PCs. Since November 18, 2026, Microsoft is gradually installing it on home PCs running 24H2 or 25H2. It is a small update that installs quickly.",
       "whatToDo": "Nothing urgent. To get it now, open Windows Update, choose Check for updates, then Download and install.",
-      "match": { "windows": "11", "versions": ["24H2", "25H2"] },
+      "match": {
+        "windows": "11",
+        "versions": [
+          "24H2",
+          "25H2"
+        ]
+      },
       "action": "run:winupdate",
       "actionLabel": "Open Windows Update",
       "source": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
@@ -61,7 +208,9 @@
       "title": "Windows 10: free security updates now run until October 12, 2027",
       "summary": "Windows 10 support ended in October 2025. Microsoft extended its free Extended Security Updates program for home PCs by one more year, to October 12, 2027.",
       "whatToDo": "Make sure this PC is enrolled. Open Windows Update and look for the Extended Security Updates enrollment message. You may need to sign in with a Microsoft account. Plan a move to Windows 11 before October 2027.",
-      "match": { "windows": "10" },
+      "match": {
+        "windows": "10"
+      },
       "action": "run:winupdate",
       "actionLabel": "Open Windows Update",
       "source": "https://www.helpnetsecurity.com/2026/06/26/microsoft-windows-10-free-security-updates-esu-program/",
@@ -74,7 +223,9 @@
       "title": "AMD Radeon driver bug that kept writing to your drive is fixed",
       "summary": "AMD Software 26.11.1 (November 12) fixed heavy background writes to the system drive on Radeon RX 7000 and newer, including writes while moving or resizing windows. Version 26.11.2 (November 18) fixed the same problem for RX 5000 and RX 6000 on Windows 10, plus Smart Access Memory turning off after installing on Windows 10.",
       "whatToDo": "Update AMD Software: Adrenalin Edition to version 26.11.2 or newer.",
-      "match": { "gpu": "AMD|Radeon" },
+      "match": {
+        "gpu": "AMD|Radeon"
+      },
       "action": "url:https://www.amd.com/en/support/download/drivers.html",
       "actionLabel": "Get the AMD driver",
       "source": "https://www.amd.com/en/resources/support-articles/release-notes/RN-RAD-WIN-26-11-2.html",
@@ -86,8 +237,11 @@
       "type": "problem",
       "title": "NVIDIA RTX 50 series: video freezes or goes black after driver 621.01",
       "summary": "NVIDIA driver 621.14 (November 4, 2026) fixes video playback that could freeze or show a black screen on some GeForce RTX 50 series cards after driver 621.01.",
-      "whatToDo": "Update the NVIDIA driver to 621.14 or newer, using the NVIDIA App or the NVIDIA website.",
-      "match": { "gpu": "RTX 50", "nvidiaDriverBelow": "621.14" },
+      "whatToDo": "Update the NVIDIA driver to 621.40 or newer (621.47 is the latest), using the NVIDIA App or the NVIDIA website. Skip 621.14 and 621.24, which had a bug that wrote too much to the drive.",
+      "match": {
+        "gpu": "RTX 50",
+        "nvidiaDriverBelow": "621.14"
+      },
       "action": "url:https://www.nvidia.com/en-us/drivers/",
       "actionLabel": "Get the NVIDIA driver",
       "source": "https://www.techspot.com/drivers/driver/file/information/18444/",
@@ -100,7 +254,10 @@
       "title": "Older NVIDIA GTX 900 and GTX 10 series cards: install the security driver",
       "summary": "NVIDIA released security driver 582.78 on September 30, 2026 for older Maxwell, Pascal and Volta cards, which includes the GeForce GTX 900 and GTX 10 series.",
       "whatToDo": "Install NVIDIA driver 582.78 or newer from the NVIDIA website.",
-      "match": { "gpu": "GTX (9[5-8]0|10[5-8]0)|TITAN (X|Xp|V)", "nvidiaDriverBelow": "582.78" },
+      "match": {
+        "gpu": "GTX (9[5-8]0|10[5-8]0)|TITAN (X|Xp|V)",
+        "nvidiaDriverBelow": "582.78"
+      },
       "action": "url:https://www.nvidia.com/en-us/drivers/",
       "actionLabel": "Get the NVIDIA driver",
       "source": "https://www.elevenforum.com/t/latest-nvidia-geforce-graphics-drivers-for-windows-11.632/page-48",
